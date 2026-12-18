@@ -16,8 +16,16 @@ export const campaignConfig = {
    * como "Próximamente" en lugar de enlazar a cuentas inventadas.
    */
   social: {
-    instagram: null as string | null,
-    tiktok: null as string | null,
-    facebook: null as string | null,
+    /** WhatsApp oficial confirmado en negocio.md (+57 323 266 4946). */
+    whatsapp:
+      'https://wa.me/573232664946?text=' +
+      encodeURIComponent(
+        'Hola, acabo de registrarme en la lista dorada y quiero conocer todos mis beneficios.',
+      ),
+    /** Página web oficial. [CONFIRMAR dominio final] Temporalmente la raíz de esta landing. */
+    website: '/' as string | null,
+    instagram: 'https://www.instagram.com/pizzadoradacolombia' as string | null,
+    facebook:
+      'https://www.facebook.com/people/Pizza-dorada-Colombia/61596437458144/' as string | null,
   },
 } as const;

@@ -37,7 +37,13 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="es" className={`${playfair.variable} ${jakarta.variable}`}>
-      <body>{children}</body>
+      <body>
+        {children}
+        <noscript>
+          {/* Sin JS no hay intro: mostramos el contenido de inmediato. */}
+          <style>{'.intro-content{opacity:1!important;transform:none!important}.intro-veil{opacity:1!important;animation:none!important}'}</style>
+        </noscript>
+      </body>
     </html>
   );
 }

@@ -40,7 +40,7 @@ const EMPTY_TRACKING: TrackingParams = {
 const TRACKING_STORAGE_KEY = 'md_tracking';
 const FIELD_ORDER: readonly LeadField[] = ['nombre', 'telefono', 'correo', 'autorizacion'];
 const INPUT_BASE =
-  'min-h-12 w-full rounded-control border bg-surface-container-lowest px-md py-sm type-body-lg text-on-surface placeholder:text-on-surface-variant/70 transition-shadow duration-150 focus:border-secondary-fixed-dim focus:shadow-gold-focus focus:outline-none';
+  'min-h-12 w-full rounded-control border bg-brand-crema-oscura/90 px-md py-sm type-body-lg text-on-secondary-fixed placeholder:text-on-secondary-fixed-variant/60 transition-shadow duration-150 focus:border-brand-oro focus:shadow-gold-focus focus:outline-none';
 
 function asNullableString(value: unknown): string | null {
   return typeof value === 'string' && value.trim() !== '' ? value : null;
@@ -193,7 +193,7 @@ export function LeadForm({ view, onRegistered }: LeadFormProps) {
       noValidate
       onSubmit={handleSubmit}
       aria-label="Formulario Lista Dorada"
-      className="flex flex-col gap-md"
+      className="flex flex-col gap-sm sm:gap-md"
     >
       {generalError ? (
         <p
@@ -219,7 +219,7 @@ export function LeadForm({ view, onRegistered }: LeadFormProps) {
       </div>
 
       <div className="flex flex-col gap-xs">
-        <label htmlFor="md-nombre" className="type-label-lg text-on-surface">
+        <label htmlFor="md-nombre" className="type-label-lg text-brand-cafe">
           Nombre completo
         </label>
         <input
@@ -240,7 +240,7 @@ export function LeadForm({ view, onRegistered }: LeadFormProps) {
           aria-invalid={errors.nombre ? true : undefined}
           aria-describedby={errors.nombre ? 'md-nombre-error' : undefined}
           placeholder="Tu nombre y apellido"
-          className={cn(INPUT_BASE, errors.nombre ? 'border-error' : 'border-outline-variant')}
+          className={cn(INPUT_BASE, errors.nombre ? 'border-error' : 'border-brand-oro/60')}
         />
         {errors.nombre ? (
           <p id="md-nombre-error" aria-live="polite" className="type-body-sm text-error">
@@ -250,18 +250,18 @@ export function LeadForm({ view, onRegistered }: LeadFormProps) {
       </div>
 
       <div className="flex flex-col gap-xs">
-        <label htmlFor="md-telefono" className="type-label-lg text-on-surface">
+        <label htmlFor="md-telefono" className="type-label-lg text-brand-cafe">
           Teléfono (WhatsApp)
         </label>
         <div
           className={cn(
-            'flex min-h-12 overflow-hidden rounded-control border bg-surface-container-lowest transition-shadow duration-150 focus-within:border-secondary-fixed-dim focus-within:shadow-gold-focus',
-            errors.telefono ? 'border-error' : 'border-outline-variant',
+            'flex min-h-12 overflow-hidden rounded-control border bg-brand-crema-oscura/90 transition-shadow duration-150 focus-within:border-brand-oro focus-within:shadow-gold-focus',
+            errors.telefono ? 'border-error' : 'border-brand-oro/60',
           )}
         >
           <span
             aria-hidden="true"
-            className="flex items-center border-r border-outline-variant bg-surface-container px-md type-title-md text-on-surface-variant"
+            className="flex items-center border-r border-brand-oro/40 bg-secondary-container px-md type-title-md text-brand-cafe"
           >
             +57
           </span>
@@ -284,7 +284,7 @@ export function LeadForm({ view, onRegistered }: LeadFormProps) {
             aria-invalid={errors.telefono ? true : undefined}
             aria-describedby={errors.telefono ? 'md-telefono-error' : 'md-telefono-hint'}
             placeholder="300 123 4567"
-            className="min-h-12 w-full flex-1 bg-transparent px-md py-sm type-body-lg text-on-surface placeholder:text-on-surface-variant/70 focus:outline-none focus-visible:outline-none focus-visible:shadow-none"
+            className="min-h-12 w-full flex-1 bg-transparent px-md py-sm type-body-lg text-on-secondary-fixed placeholder:text-on-secondary-fixed-variant/60 focus:outline-none focus-visible:outline-none focus-visible:shadow-none"
           />
         </div>
         {errors.telefono ? (
@@ -292,14 +292,14 @@ export function LeadForm({ view, onRegistered }: LeadFormProps) {
             {errors.telefono}
           </p>
         ) : (
-          <p id="md-telefono-hint" className="type-body-sm text-on-surface-variant">
+          <p id="md-telefono-hint" className="type-body-sm text-on-secondary-fixed-variant">
             Celular colombiano de 10 dígitos.
           </p>
         )}
       </div>
 
       <div className="flex flex-col gap-xs">
-        <label htmlFor="md-correo" className="type-label-lg text-on-surface">
+        <label htmlFor="md-correo" className="type-label-lg text-brand-cafe">
           Correo electrónico
         </label>
         <input
@@ -320,7 +320,7 @@ export function LeadForm({ view, onRegistered }: LeadFormProps) {
           aria-invalid={errors.correo ? true : undefined}
           aria-describedby={errors.correo ? 'md-correo-error' : undefined}
           placeholder="nombre@correo.com"
-          className={cn(INPUT_BASE, errors.correo ? 'border-error' : 'border-outline-variant')}
+          className={cn(INPUT_BASE, errors.correo ? 'border-error' : 'border-brand-oro/60')}
         />
         {errors.correo ? (
           <p id="md-correo-error" aria-live="polite" className="type-body-sm text-error">
@@ -346,9 +346,9 @@ export function LeadForm({ view, onRegistered }: LeadFormProps) {
             onFocus={markStarted}
             aria-invalid={errors.autorizacion ? true : undefined}
             aria-describedby={errors.autorizacion ? 'md-autorizacion-error' : undefined}
-            className="mt-0.5 size-6 shrink-0 cursor-pointer accent-primary"
+            className="mt-0.5 size-6 shrink-0 cursor-pointer accent-brand-cafe"
           />
-          <label htmlFor="md-autorizacion" className="cursor-pointer type-body-md text-on-surface">
+          <label htmlFor="md-autorizacion" className="cursor-pointer type-body-md text-on-secondary-fixed">
             Autorizo el tratamiento de mis datos personales conforme a la Ley 1581 de 2012 y a la{' '}
             <a
               href={politicaHref}
@@ -370,14 +370,15 @@ export function LeadForm({ view, onRegistered }: LeadFormProps) {
 
       <button
         type="submit"
-        disabled={submitting}
+        disabled={submitting || !autorizacion}
         aria-busy={submitting}
-        className="inline-flex min-h-13 w-full cursor-pointer items-center justify-center gap-sm rounded-control bg-primary-container px-lg py-md text-center type-title-md uppercase text-on-primary shadow-cta transition-colors duration-150 hover:bg-primary active:bg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-oro disabled:cursor-not-allowed disabled:opacity-70"
+        title={!autorizacion ? 'Autoriza el tratamiento de datos para continuar' : undefined}
+        className="inline-flex min-h-12 w-full cursor-pointer items-center justify-center gap-sm rounded-control bg-primary-container px-lg py-sm text-center type-title-md uppercase text-on-primary shadow-cta transition-colors duration-150 hover:bg-primary active:bg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-oro disabled:cursor-not-allowed disabled:opacity-70 sm:min-h-13 sm:py-md"
       >
         {submitting ? 'ENVIANDO…' : buttonLabel}
       </button>
 
-      <p className="type-body-sm text-on-surface-variant">
+      <p className="type-body-sm text-on-secondary-fixed-variant">
         Al registrarte aceptas la{' '}
         <a
           href={politicaHref}
@@ -391,7 +392,7 @@ export function LeadForm({ view, onRegistered }: LeadFormProps) {
       </p>
 
       {view === 'intriga' ? (
-        <p className="flex items-start gap-xs rounded-control bg-secondary-container/60 px-md py-sm type-body-sm text-on-secondary-fixed-variant">
+        <p className="hidden items-start gap-xs rounded-control border border-brand-oro/50 bg-secondary-container px-md py-sm type-body-sm text-brand-cafe sm:flex">
           <SparkIcon className="mt-0.5 size-4 shrink-0" />
           Es gratis, rápido y sin spam. Puedes darte de baja cuando quieras.
         </p>
