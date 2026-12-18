@@ -371,8 +371,17 @@
 .ticket-modal {
   min-height: 34rem;
   max-height: calc(100svh - 1rem);
-  overflow: hidden;
+  overflow-x: hidden;
+  /* En móvil el contenido puede desbordar la altura: se permite scroll interno. */
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
   animation: ticket-in 560ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (min-width: 768px) {
+  .ticket-modal {
+    overflow: hidden;
+  }
 }
 
 /* Aparición del boleto: entra girando y con rebote suave. */
