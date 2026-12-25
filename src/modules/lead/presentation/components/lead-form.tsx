@@ -388,7 +388,7 @@ export function LeadForm({ view, onRegistered }: LeadFormProps) {
         >
           política de tratamiento de datos
         </a>
-        . Solo te escribiremos para contarte el secreto y enviarte la promoción de lanzamiento.
+        . Solo te escribiremos para contarte el secreto y enviarte tu beneficio.
       </p>
 
       {view === 'intriga' ? (

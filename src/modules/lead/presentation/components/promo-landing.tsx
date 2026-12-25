@@ -37,13 +37,15 @@ export function PromoLanding({ initiallyRegistered }: PromoLandingProps) {
             />
             <span className="type-headline-sm text-inverse-on-surface">Pizza Dorada</span>
           </span>
-          <span className="inline-flex min-h-10 items-center gap-sm rounded-full bg-secondary-container px-md py-sm type-label-md uppercase text-on-secondary-container shadow-gold-inset">
-            <SparkIcon className="size-4" />
-            Promo de lanzamiento
-          </span>
         </header>
 
         <section className="mx-auto flex w-full max-w-content flex-1 flex-col items-center justify-center gap-lg py-xl text-center">
+          <span className="inline-flex min-h-10 items-center gap-sm rounded-full bg-secondary-container px-md py-sm type-label-md uppercase text-on-secondary-container shadow-gold-inset">
+            <SparkIcon className="size-4" />
+            Obtén tu promoción
+            <SparkIcon className="size-4" />
+          </span>
+
           <p className="inline-flex items-center gap-sm type-label-md uppercase text-secondary-fixed-dim">
             <PinIcon className="size-4 shrink-0" />
             Ya llegó · Mosquera · Funza · Madrid
