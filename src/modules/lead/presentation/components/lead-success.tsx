@@ -30,17 +30,6 @@ export function LeadSuccess({ view }: LeadSuccessProps) {
         </p>
       </div>
 
-      {view === 'promo' ? (
-        <div className="flex flex-col gap-xs rounded-card border border-brand-oro/60 bg-secondary-container p-md">
-          <p className="type-label-lg text-brand-cafe">Condiciones de tu promoción</p>
-          <p className="type-body-md text-brand-cafe/80">
-            Aplica solo a la primera compra, solo para pizzas tamaño Dorino ($19.999), domicilio
-            gratis incluido en esa primera compra, en Mosquera, Funza y Madrid. Vigente hasta
-            finales de diciembre de 2026.
-          </p>
-        </div>
-      ) : null}
-
       <div className="flex flex-col gap-sm">
         <p className="text-center type-body-md text-on-secondary-fixed-variant">
           Puedes seguirnos en nuestras redes sociales para conocer más sobre nosotros y tus
@@ -48,6 +37,17 @@ export function LeadSuccess({ view }: LeadSuccessProps) {
         </p>
         <SocialFollow />
       </div>
+
+      {view === 'promo' ? (
+        <div className="flex flex-col gap-xs rounded-card border border-brand-oro/60 bg-secondary-container p-md">
+          <p className="type-label-md text-brand-cafe">Condiciones de tu promoción</p>
+          <p className="type-body-sm text-brand-cafe/80">
+            Aplica solo en el pedido siguiente después de inscribirte en el club, con domicilio
+            gratis para cualquier tamaño de pizza, en Mosquera, Funza y Madrid. Vigente hasta
+            finales de diciembre de 2026.
+          </p>
+        </div>
+      ) : null}
     </div>
   );
 }

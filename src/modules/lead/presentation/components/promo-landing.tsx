@@ -50,38 +50,19 @@ export function PromoLanding({ initiallyRegistered }: PromoLandingProps) {
           </p>
 
           <h1 className="type-display-lg-mobile text-inverse-on-surface md:type-display-lg">
-            LLEGÓ PIZZA DORADA. Y TU PRIMERA PIZZA TIENE{' '}
-            <span className="text-brand-oro">DOMICILIO GRATIS</span>.
+            Llegó <span className="text-brand-oro">Pizza Dorada</span>
+            <br />
+            Sabor artesanal recién salida del horno hasta tu puerta.
           </h1>
 
           <p className="type-title-lg text-inverse-on-surface">
-            Tu primera Pizza Dorada por{' '}
-            <span className="text-brand-oro">$19.999</span> con domicilio GRATIS. Solo por
-            registrarte en la lista dorada.
+            Únete a la <span className="text-brand-oro">Lista Dorada</span> para acceder a{' '}
+            <span className="text-brand-oro">ofertas especiales</span> y disfrutar tu siguiente
+            pedido con <span className="text-brand-oro">domicilio gratis</span> en Mosquera, Funza
+            y Madrid.
           </p>
 
-          <div className="flex w-full flex-col gap-xs rounded-card border border-brand-oro/40 bg-inverse-surface/70 p-lg text-left shadow-gold-inset backdrop-blur-sm">
-            <p className="type-label-lg uppercase text-secondary-fixed-dim">
-              Condiciones de la promoción
-            </p>
-            <p className="type-body-md text-inverse-on-surface/85">
-              Aplica solo a la primera compra, solo para pizzas tamaño Dorino ($19.999), domicilio
-              gratis incluido en esa primera compra, en Mosquera, Funza y Madrid. Vigente hasta
-              finales de diciembre de 2026.
-            </p>
-          </div>
-
           <LeadCapture view="promo" initiallyRegistered={initiallyRegistered} />
-
-          <div className="relative hidden aspect-[4/3] w-full max-w-content overflow-hidden rounded-panel border border-brand-oro/30 shadow-e3 sm:block">
-            <Image
-              src="/pizzas/peperoni.webp"
-              alt="Pizza artesanal horneada al horno de piedra de Pizza Dorada"
-              fill
-              sizes="(min-width: 1024px) 576px, 100vw"
-              className="object-cover"
-            />
-          </div>
         </section>
 
         <footer className="border-t border-brand-oro/25 pt-md text-center">

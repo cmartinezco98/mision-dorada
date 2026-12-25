@@ -366,21 +366,21 @@
 }
 
 /* ==========================================================================
-   Modal "boleto dorado" — alturas adaptables por dispositivo, sin scroll.
+   Modal "boleto dorado" — alturas adaptables por dispositivo, con scroll interno
+   cuando el contenido desborda en cualquier breakpoint.
    ========================================================================== */
 .ticket-modal {
   min-height: 34rem;
-  max-height: calc(100svh - 1rem);
+  max-height: calc(100svh - 2rem);
   overflow-x: hidden;
-  /* En móvil el contenido puede desbordar la altura: se permite scroll interno. */
   overflow-y: auto;
   -webkit-overflow-scrolling: touch;
   animation: ticket-in 560ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
-@media (min-width: 768px) {
+@media (min-width: 640px) {
   .ticket-modal {
-    overflow: hidden;
+    max-height: calc(100svh - 3rem);
   }
 }
 
@@ -425,14 +425,14 @@
 @media (min-width: 768px) {
   .ticket-modal {
     min-height: 38rem;
-    max-height: calc(100svh - 2rem);
+    max-height: calc(100svh - 3rem);
   }
 }
 
 @media (min-width: 1024px) {
   .ticket-modal {
     min-height: 42rem;
-    max-height: 46rem;
+    max-height: min(46rem, calc(100svh - 3rem));
   }
 }
 

@@ -7,7 +7,7 @@ export const campaignConfig = {
   /** Ruta pública del PDF de política de datos. [CONFIRMAR ruta final del sitio] */
   politicaDatosUrl: '/legal/politica-tratamiento-datos.pdf',
   /**
-   * [CONFIRMAR] Si la promo completa ($19.999) debe verse antes del 23/12/2026.
+   * [CONFIRMAR] Si la promo completa (siguiente pedido con domicilio gratis) debe verse antes del 23/12/2026.
    * `false` = Estado A (intriga) hasta la revelación; `true` = mostrar Estado B siempre.
    */
   showPromoBeforeReveal: false,

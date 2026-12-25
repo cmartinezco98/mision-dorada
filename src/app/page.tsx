@@ -15,9 +15,9 @@ export async function generateMetadata(): Promise<Metadata> {
   const view = resolveCampaignView(Date.now(), campaignConfig.showPromoBeforeReveal);
 
   if (view === 'promo') {
-    const title = 'Pizza Dorada | Tu primera pizza con domicilio gratis';
+    const title = 'Pizza Dorada | Tu siguiente pedido con domicilio gratis';
     const description =
-      'Tu primera Pizza Dorada por $19.999 con domicilio GRATIS. Regístrate en la lista dorada. Mosquera, Funza y Madrid.';
+      'Tu siguiente pedido en Pizza Dorada va con domicilio GRATIS después de inscribirte en el club. Regístrate en la lista dorada. Mosquera, Funza y Madrid.';
     return {
       title,
       description,
@@ -33,7 +33,7 @@ export async function generateMetadata(): Promise<Metadata> {
 
   const title = '¿Ya viste los raros del barrio? | Lista Dorada';
   const description =
-    'El secreto se revela muy pronto. Regístrate gratis y desbloquea un beneficio especial en tu primera compra.';
+    'El secreto se revela muy pronto. Regístrate gratis y desbloquea un beneficio especial en tu siguiente pedido.';
   return {
     title,
     description,

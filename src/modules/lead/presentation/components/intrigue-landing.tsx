@@ -49,7 +49,7 @@ export function IntrigueLanding({ initiallyRegistered }: IntrigueLandingProps) {
 
           <div className="flex w-full items-center justify-center gap-md rounded-card bg-primary-container px-lg py-md text-center text-on-primary shadow-cta">
             <p className="type-title-lg">
-              Regístrate gratis y desbloquea un beneficio especial en tu primera compra.
+              Regístrate gratis y desbloquea un beneficio especial en tu siguiente pedido.
             </p>
           </div>
 
